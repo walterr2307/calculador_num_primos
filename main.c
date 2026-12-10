@@ -41,14 +41,14 @@ void iniciarListaPrimos()
 {
     // Produz a sequência:
     // 2 -> 3 -> 5 -> 7
-    for (int i = 2; i <= 7; i += 17 % i)
+    for (int i = 2; i < 11; i += 137 % i)
     {
         fprintf(file, "%d. %d\n", ++ordem, i);
 
         // Armazena apenas 5 e 7 no vetor.
         // 2 e 3 não são necessários porque
         // depois só serão testados números da forma 6k±1.
-        if (i >= 5)
+        if (i > 3)
             numPrimos[indice++] = i;
     }
 }
